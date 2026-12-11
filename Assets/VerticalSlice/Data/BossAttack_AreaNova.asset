@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d4b30b6d4ce43488c2f2e28557d2e9, type: 3}
+  m_Name: BossAttack_AreaNova
+  m_EditorClassIdentifier: Assembly-CSharp::VerticalSlice.Boss.BossAttackPatternData
+  attackName: "Colapso de \xC1rea"
+  archetype: 1
+  damageType: 3
+  selectionWeight: 1.1
+  telegraphDuration: 1.05
+  trackPlayerDuringTelegraph: 1
+  aimLockBeforeExecution: 0.42
+  executionDuration: 0.26
+  executionSpeed: 0
+  dashForwardDistance: 0
+  pulseCount: 1
+  intervalBetweenPulses: 0.3
+  recoveryDuration: 0.72
+  rangeOrRadius: 4.8
+  attackWidth: 2
+  targetPlayerPositionForArea: 1
+  damage: 22
+  isParryable: 0
+  staggerDurationOnParry: 2
+  exposeWeakPointOnParry: 0
+  weakPointDurationOnParry: 2.4
+  exposeWeakPointAfterCompletion: 1
+  weakPointDurationAfterCompletion: 2.5
+  telegraphColor: {r: 1, g: 0.45, b: 0.12, a: 0.45}
+  activeDamageColor: {r: 1, g: 0.2, b: 0.1, a: 0.88}

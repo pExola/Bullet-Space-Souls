@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d4b30b6d4ce43488c2f2e28557d2e9, type: 3}
+  m_Name: BossAttack_ParryableLunge
+  m_EditorClassIdentifier: Assembly-CSharp::VerticalSlice.Boss.BossAttackPatternData
+  attackName: "Investida Apar\xE1vel"
+  archetype: 2
+  damageType: 4
+  selectionWeight: 1.3
+  telegraphDuration: 0.88
+  trackPlayerDuringTelegraph: 1
+  aimLockBeforeExecution: 0.28
+  executionDuration: 0.24
+  executionSpeed: 18
+  dashForwardDistance: 4.4
+  pulseCount: 1
+  intervalBetweenPulses: 0.3
+  recoveryDuration: 0.75
+  rangeOrRadius: 6.5
+  attackWidth: 2.8
+  targetPlayerPositionForArea: 0
+  damage: 24
+  isParryable: 1
+  staggerDurationOnParry: 2.6
+  exposeWeakPointOnParry: 1
+  weakPointDurationOnParry: 2.8
+  exposeWeakPointAfterCompletion: 0
+  weakPointDurationAfterCompletion: 2.2
+  telegraphColor: {r: 1, g: 0.86, b: 0.15, a: 0.5}
+  activeDamageColor: {r: 1, g: 0.96, b: 0.35, a: 0.92}

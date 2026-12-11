@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d4b30b6d4ce43488c2f2e28557d2e9, type: 3}
+  m_Name: BossAttack_Phase2_AreaChain
+  m_EditorClassIdentifier: Assembly-CSharp::VerticalSlice.Boss.BossAttackPatternData
+  attackName: "Erup\xE7\xE3o em Cadeia"
+  archetype: 1
+  damageType: 3
+  selectionWeight: 1.1
+  telegraphDuration: 0.92
+  trackPlayerDuringTelegraph: 1
+  aimLockBeforeExecution: 0.36
+  executionDuration: 0.22
+  executionSpeed: 0
+  dashForwardDistance: 0
+  pulseCount: 2
+  intervalBetweenPulses: 0.32
+  recoveryDuration: 0.65
+  rangeOrRadius: 4.4
+  attackWidth: 2.6
+  targetPlayerPositionForArea: 1
+  damage: 22
+  isParryable: 0
+  staggerDurationOnParry: 2.4
+  exposeWeakPointOnParry: 1
+  weakPointDurationOnParry: 2.4
+  exposeWeakPointAfterCompletion: 1
+  weakPointDurationAfterCompletion: 2.1
+  telegraphColor: {r: 1, g: 0.35, b: 0.15, a: 0.48}
+  activeDamageColor: {r: 1, g: 0.14, b: 0.08, a: 0.9}

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a8d4b30b6d4ce43488c2f2e28557d2e9, type: 3}
+  m_Name: BossAttack_DirectionalBeam
+  m_EditorClassIdentifier: Assembly-CSharp::VerticalSlice.Boss.BossAttackPatternData
+  attackName: Feixe Direcional
+  archetype: 0
+  damageType: 2
+  selectionWeight: 1.2
+  telegraphDuration: 0.95
+  trackPlayerDuringTelegraph: 1
+  aimLockBeforeExecution: 0.32
+  executionDuration: 0.28
+  executionSpeed: 0
+  dashForwardDistance: 0
+  pulseCount: 1
+  intervalBetweenPulses: 0.3
+  recoveryDuration: 0.65
+  rangeOrRadius: 13.5
+  attackWidth: 2.6
+  targetPlayerPositionForArea: 0
+  damage: 18
+  isParryable: 0
+  staggerDurationOnParry: 2
+  exposeWeakPointOnParry: 0
+  weakPointDurationOnParry: 2.4
+  exposeWeakPointAfterCompletion: 0
+  weakPointDurationAfterCompletion: 2.2
+  telegraphColor: {r: 1, g: 0.3, b: 0.18, a: 0.45}
+  activeDamageColor: {r: 1, g: 0.12, b: 0.12, a: 0.9}

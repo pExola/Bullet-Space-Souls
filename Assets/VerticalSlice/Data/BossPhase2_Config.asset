@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1536cf10e1bcaf47a6f3a5711297dca, type: 3}
+  m_Name: BossPhase2_Config
+  m_EditorClassIdentifier: Assembly-CSharp::VerticalSlice.Boss.BossPhaseConfig
+  phaseNumber: 2
+  phaseDisplayName: "FASE 2 \u2014 SOBRECARGA"
+  healthThresholdNormalized: 0.55
+  bossBodyColor: {r: 0.95, g: 0.16, b: 0.42, a: 1}
+  attackPatterns:
+  - {fileID: 11400000, guid: 6bdaeb1ad41ce0f40937cd7b4d639520, type: 2}
+  - {fileID: 11400000, guid: f632adea77490c14aa2f246ab5a2c7cf, type: 2}
+  - {fileID: 11400000, guid: b22bc9da28e3ea34594837136a1b8f79, type: 2}
+  moveSpeed: 4.6
+  preferredDistanceToPlayer: 5.6
+  idleDurationRange: {x: 0.5, y: 0.85}
+  telegraphDurationMultiplier: 0.92
+  recoveryDurationMultiplier: 0.82
+  attacksBeforeGuaranteedVulnerability: 3
+  guaranteedVulnerabilityDuration: 2.1
+  weakPointDurationMultiplier: 0.9
+  activateArenaHazards: 1

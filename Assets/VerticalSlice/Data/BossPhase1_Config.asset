@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1536cf10e1bcaf47a6f3a5711297dca, type: 3}
+  m_Name: BossPhase1_Config
+  m_EditorClassIdentifier: Assembly-CSharp::VerticalSlice.Boss.BossPhaseConfig
+  phaseNumber: 1
+  phaseDisplayName: "FASE 1 \u2014 SENTINELA"
+  healthThresholdNormalized: 1
+  bossBodyColor: {r: 0.82, g: 0.24, b: 0.28, a: 1}
+  attackPatterns:
+  - {fileID: 11400000, guid: f2eea6fdad4b0d345a26453e0a6fca52, type: 2}
+  - {fileID: 11400000, guid: 11ecdee92dbb4ab4eb6324ecad8b4d38, type: 2}
+  - {fileID: 11400000, guid: 3d5739531e70b8d43ad06e62d70cd960, type: 2}
+  moveSpeed: 3.2
+  preferredDistanceToPlayer: 6.5
+  idleDurationRange: {x: 0.85, y: 1.3}
+  telegraphDurationMultiplier: 1
+  recoveryDurationMultiplier: 1
+  attacksBeforeGuaranteedVulnerability: 2
+  guaranteedVulnerabilityDuration: 2.6
+  weakPointDurationMultiplier: 1
+  activateArenaHazards: 0
